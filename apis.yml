@@ -1,0 +1,28 @@
+aid: connectorvet-ai
+name: connectorvet
+description: 'connectorvet is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/connectorvet-ai/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-19'
+modified: '2026-12-19'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://connectorvet.ai
+- type: Documentation
+  url: https://connectorvet.ai/guides
+x-submission-notes: Checks remote MCP servers against Claude/ChatGPT/Copilot/Gemini; MCP server mcp.connectorvet.ai/mcp
+  (check_connector); public index /servers. MCP-only, no REST spec claimed
+x-submission-probe: root 200, invented 404, MCP 405 on GET
